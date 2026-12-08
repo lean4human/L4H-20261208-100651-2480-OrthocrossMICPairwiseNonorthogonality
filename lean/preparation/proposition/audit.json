@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one has only one basis index and no distinct effects. The source uses positive dimension. Dimension zero has an empty index type, so restricting to positive dimension preserves the meaningful claim.",
+      "clause": "pairwise-nonorthogonality",
+      "conclusion": "For every distinct a and b, the matrix trace of the corresponding effects multiplied together is nonzero. These effects are Hermitian, so this is precisely nonvanishing of the Hilbert–Schmidt product and of the Gram entry in (2).",
+      "definitions": "Equations (30)–(33) specify the original basis projectors and the two cross projectors for every j < k. OrthocrossPair and OrthocrossIndex enumerate exactly these d + 2·binom(d,2) = d² indices. orthocrossVector uses e_j, e_j + e_k, and e_j + i e_k. Multiplication by U sends them to the chosen ordered orthonormal basis. orthocrossWeight assigns 1 and 1/2, so vecMulVec with the entrywise conjugate gives precisely the rank-one orthogonal projectors. orthocrossFrame is the sum in (34). orthocrossEffect sandwiches the projector with CFC.sqrt of the inverse frame, the positive inverse square root in (35).",
+      "dependencies": "The target imports Mathlib.Analysis.Matrix.Order with matrix inverse, trace, finite sums, unitary group and continuous functional calculus square root. No trureturing dependency is needed to state the proposition. The fixed upstream claim gives strict positivity for all distinct indices under the same construction.",
+      "hypotheses": "Every positive finite dimension d and every ordered orthonormal basis of complex d-space. A square unitary matrix represents exactly such a basis by its columns. Distinct indices select distinct effects, since the source projectors form an operator basis and conjugation by the invertible positive inverse square root is injective.",
+      "nonvacuity": "For every positive d the identity unitary represents the standard basis. The basis projectors sum to I and the other projectors are positive semidefinite, making Ω positive definite. Hence the inverse and positive square root are well-defined. The construction has multiple indices whenever d ≥ 2.",
+      "quantifiers": "For every natural d > 0, every unitary U and every distinct pair a,b from the constructed index set.",
+      "scope_and_credit": "The registered proposition is exactly the second clause of Conjecture 2 in v5. Its first clause on arbitrarily small entries with increasing dimension has a separate target. Conjecture 1 refers to arbitrary rank-one qutrit MICs, and Conjecture 3 refers to entries of the inverse Gram matrix. The same clause already appears in v1 (20 December 2018, p. 10). Corollary 5 establishes the d = 2 case in the source, and the fixed upstream result.1 addresses all dimensions.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e27017e8a4d3565b9c5f8040ef2f902a5ca23726f5f2ba3df2362af1bebb9164",
+  "repository": "lean4human/L4H-20261208-100651-2480-OrthocrossMICPairwiseNonorthogonality",
+  "reviewer_operation": "site-review-V5t_81nCC3nYqTR_fUhDowKGqsp_udjJ01fwwxjg4N8",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The second clause is a complete independent assertion. The frozen manuscript, bilingual content and target reproduce its full domain, construction and nonorthogonality condition. The v5 paper explicitly reports the conjectures as unproved at that version, and v1 already contains this assertion. The registered proposition is exactly the second clause of Conjecture 2 in v5. Its first clause on arbitrarily small entries with increasing dimension has a separate target. Conjecture 1 refers to arbitrary rank-one qutrit MICs, and Conjecture 3 refers to entries of the inverse Gram matrix. The same clause already appears in v1 (20 December 2018, p. 10).",
+  "source_digest": "a6b9730af55cb7d61d340d004cf00b18e5a4231b987185a092aa4d0fb3046fb5",
+  "target_id": "proposition"
+}
