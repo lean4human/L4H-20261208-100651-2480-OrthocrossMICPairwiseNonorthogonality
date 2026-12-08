@@ -9,5 +9,35 @@
   "harness_revision": "e23bd358a985e46c85333ec5d51cdba90b7c58e2",
   "repository": "lean4human/L4H-20261208-100651-2480-OrthocrossMICPairwiseNonorthogonality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $d$ and every ordered orthonormal basis of $\\mathbb{C}^d$, any two effects $E_\\alpha$ and $E_\\beta$ with $\\alpha\\ne\\beta$ in the resulting orthocross minimal informationally complete measurement (MIC) satisfy\n\n$$\nG_{\\alpha\\beta}=\\operatorname{tr}(E_\\alpha E_\\beta)\\ne 0.\n$$",
+          "title": "Pairwise nonorthogonality conjecture for orthocross minimal informationally complete measurements",
+          "value": "Example 1 in §2 exhibits a three-dimensional rank-one MIC with orthogonal effects. The conjecture identifies pairwise nonorthogonality as a property of the orthocross construction in all dimensions."
+        },
+        "zh": {
+          "statement": "对任意正整数 $d$ 和 $\\mathbb{C}^d$ 的任意有序标准正交基，由此构造的正交交叉最小信息完备测量（orthocross MIC）中，任取两个指标满足 $\\alpha\\ne\\beta$ 的效应算符 $E_\\alpha$ 和 $E_\\beta$，都有\n\n$$\nG_{\\alpha\\beta}=\\operatorname{tr}(E_\\alpha E_\\beta)\\ne 0.\n$$",
+          "title": "正交交叉最小信息完备测量的两两非正交猜想",
+          "value": "第 2 节例 1 给出了含有正交效应算符的三维秩一 MIC。该猜想指出，由正交交叉法构造的测量在各维数中均具有两两非正交性。"
+        }
+      },
+      "source": {
+        "authors": [
+          "John B. DeBrota",
+          "Christopher A. Fuchs",
+          "Blake C. Stacey"
+        ],
+        "locator": "arXiv:1812.08762v5, §3.2, “MICs from Random Bases”, Conjecture 2, second clause, p. 9. Equations (30)–(35), pp. 8–9, define the construction. Equation (2), p. 2, defines the Gram entries.",
+        "path": "README.md",
+        "prior_credit": "John B. DeBrota, Christopher A. Fuchs, and Blake C. Stacey posed the conjecture. Their Corollary 5 proves the two-dimensional case for any MIC. TrureTuring’s OrthocrossNonorthogonality.result.1 proves the conjectured nonorthogonality for every orthocross MIC by showing that each off-diagonal Gram entry is strictly positive.",
+        "revision": "b141539803fab591fb3a6b172c7274ca20f4e4a3",
+        "sha256": "a6b9730af55cb7d61d340d004cf00b18e5a4231b987185a092aa4d0fb3046fb5"
+      },
+      "state": "preparing",
+      "target_digest": "608d37f317578ddca9558166b0577e77c8dae727a586a49d8d2bd4874d48df72"
+    }
+  }
 }
