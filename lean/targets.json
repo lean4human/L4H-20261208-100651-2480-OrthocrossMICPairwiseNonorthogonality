@@ -24,6 +24,30 @@
           "value": "第 2 节例 1 给出了含有正交效应算符的三维秩一 MIC。该猜想指出，由正交交叉法构造的测量在各维数中均具有两两非正交性。"
         }
       },
+      "review": {
+        "boundary_cases": "Dimension one has only one basis index and no distinct effects. The source uses positive dimension. Dimension zero has an empty index type, so restricting to positive dimension preserves the meaningful claim.",
+        "correspondence": {
+          "conclusion": "For every distinct a and b, the matrix trace of the corresponding effects multiplied together is nonzero. These effects are Hermitian, so this is precisely nonvanishing of the Hilbert–Schmidt product and of the Gram entry in (2).",
+          "correspondence": "The index types encode the two cross families without repetition. The basis column representation and weighted outer products reproduce the exact phase convention of (32) and (33). Positive definiteness ensures that the CFC expression is the normalization specified in (35). Matrix trace implements (2).",
+          "definitions": "Equations (30)–(33) specify the original basis projectors and the two cross projectors for every j < k. OrthocrossPair and OrthocrossIndex enumerate exactly these d + 2·binom(d,2) = d² indices. orthocrossVector uses e_j, e_j + e_k, and e_j + i e_k. Multiplication by U sends them to the chosen ordered orthonormal basis. orthocrossWeight assigns 1 and 1/2, so vecMulVec with the entrywise conjugate gives precisely the rank-one orthogonal projectors. orthocrossFrame is the sum in (34). orthocrossEffect sandwiches the projector with CFC.sqrt of the inverse frame, the positive inverse square root in (35).",
+          "hypotheses": "Every positive finite dimension d and every ordered orthonormal basis of complex d-space. A square unitary matrix represents exactly such a basis by its columns. Distinct indices select distinct effects, since the source projectors form an operator basis and conjugation by the invertible positive inverse square root is injective.",
+          "reviewer": "site-review-V5t_81nCC3nYqTR_fUhDowKGqsp_udjJ01fwwxjg4N8",
+          "scope": "The registered proposition is exactly the second clause of Conjecture 2 in v5. Its first clause on arbitrarily small entries with increasing dimension has a separate target. Conjecture 1 refers to arbitrary rank-one qutrit MICs, and Conjecture 3 refers to entries of the inverse Gram matrix. The same clause already appears in v1 (20 December 2018, p. 10).",
+          "source_statement": "DeBrota, Fuchs and Stacey, arXiv:1812.08762v5, §3.2, p. 9, Conjecture 2, second clause: “no two elements of an orthocross MIC can be exactly orthogonal.” The construction is in (30)–(35) and Gram entries in (2)."
+        },
+        "dependencies": "The target imports Mathlib.Analysis.Matrix.Order with matrix inverse, trace, finite sums, unitary group and continuous functional calculus square root. No trureturing dependency is needed to state the proposition. The fixed upstream claim gives strict positivity for all distinct indices under the same construction.",
+        "domains": "Natural dimensions greater than zero, finite complex square matrices, unitary bases, and two distinct indices in a finite sum type.",
+        "evidence": {
+          "audit_sha256": "9ed22b5dafa9074ba945293e002fc7d4ece9463a7e424e0cfb2def0e2dc0a23f",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e27017e8a4d3565b9c5f8040ef2f902a5ca23726f5f2ba3df2362af1bebb9164"
+        },
+        "nonvacuity": "For every positive d the identity unitary represents the standard basis. The basis projectors sum to I and the other projectors are positive semidefinite, making Ω positive definite. Hence the inverse and positive square root are well-defined. The construction has multiple indices whenever d ≥ 2.",
+        "preparer": "site-publication-b141539803fab591fb3a6b172c7274ca20f4e4a3",
+        "reviewer": "site-review-V5t_81nCC3nYqTR_fUhDowKGqsp_udjJ01fwwxjg4N8",
+        "source_sha256": "a6b9730af55cb7d61d340d004cf00b18e5a4231b987185a092aa4d0fb3046fb5",
+        "target_digest": "608d37f317578ddca9558166b0577e77c8dae727a586a49d8d2bd4874d48df72"
+      },
       "source": {
         "authors": [
           "John B. DeBrota",
@@ -36,7 +60,7 @@
         "revision": "b141539803fab591fb3a6b172c7274ca20f4e4a3",
         "sha256": "a6b9730af55cb7d61d340d004cf00b18e5a4231b987185a092aa4d0fb3046fb5"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "608d37f317578ddca9558166b0577e77c8dae727a586a49d8d2bd4874d48df72"
     }
   }
